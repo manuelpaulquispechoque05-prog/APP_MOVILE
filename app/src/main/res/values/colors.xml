@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Material 3 - Primary (Indigo) -->
+    <color name="primary">#1A237E</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#DEE0FF</color>
+    <color name="on_primary_container">#00006E</color>
+
+    <!-- Material 3 - Secondary (Orange) -->
+    <color name="secondary">#FF6D00</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#FFDBC1</color>
+    <color name="on_secondary_container">#2E1500</color>
+
+    <!-- Material 3 - Tertiary -->
+    <color name="tertiary">#006C4C</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <!-- Material 3 - Error -->
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Material 3 - Surface / Background -->
+    <color name="surface">#FFFBFF</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+
+    <!-- Legacy colors (kept for existing references) -->
+    <color name="categoria_text">#1A237E</color>
+    <color name="velocidad_section">#1A237E</color>
+    <color name="potencia_section">#FF6D00</color>
+    <color name="alert_red_text">#F44336</color>
+    <color name="alert_red_bg">#1AF44336</color>
+</resources>

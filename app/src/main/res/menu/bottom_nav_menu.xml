@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/nav_cronometro"
+        android:icon="@drawable/ic_nav_stopwatch"
+        android:title="@string/nav_cronometro" />
+    <item
+        android:id="@+id/nav_planilla"
+        android:icon="@drawable/ic_nav_planilla"
+        android:title="@string/nav_planilla" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_profile_placeholder"
+        android:title="@string/nav_perfil" />
+</menu>

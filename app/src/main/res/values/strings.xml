@@ -1,0 +1,218 @@
+<resources>
+    <string name="app_name">ClubAtletismo</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Gestiona tu club de atletismo</string>
+    <string name="hint_correo">Correo Electrónico</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_iniciar_sesion">INICIAR SESIÓN</string>
+    <string name="btn_google_signin">G  Iniciar sesión con Google</string>
+    <string name="label_no_cuenta">¿No tienes cuenta?</string>
+    <string name="label_registrarse">Registrarse</string>
+
+    <!-- Registration (HU1 + HU2) -->
+    <string name="registration_title">Registro de Atleta</string>
+    <string name="registration_credenciales">Credenciales de Acceso</string>
+    <string name="label_datos_personales">Datos Personales</string>
+    <string name="hint_documento">N° Documento</string>
+    <string name="hint_nombre">Nombre Completo</string>
+    <string name="hint_edad">Edad</string>
+    <string name="registration_error_permiso">Debe adjuntar el permiso firmado para menores de edad</string>
+    <string name="label_condicion_fisica">Condición Física de Ingreso</string>
+    <string name="hint_peso_inicial">Peso Inicial</string>
+    <string name="hint_estatura_inicial">Estatura Inicial</string>
+    <string name="label_permiso_menor">Permiso Familiar Obligatorio (Menor de Edad)</string>
+    <string name="hint_telefono_emergencia">Teléfono de Emergencia</string>
+    <string name="btn_adjuntar_permiso">Adjuntar Permiso Firmado</string>
+    <string name="btn_tomar_foto_permiso">Tomar Foto del Permiso</string>
+    <string name="label_permiso_adjunto">Permiso adjunto correctamente</string>
+    <string name="btn_registrar">REGISTRAR</string>
+
+    <!-- Profile (HU3) -->
+    <string name="placeholder_nombre_atleta">Nombre del Atleta</string>
+    <string name="placeholder_documento">DNI 00000000</string>
+    <string name="label_categoria">Categoría</string>
+    <string name="categoria_infantil">Infantil</string>
+
+    <!-- Profile - Usuario -->
+    <string name="profile_hint_nombre">Nombre Completo</string>
+    <string name="profile_hint_correo">Correo Electrónico</string>
+    <string name="profile_hint_rol">Rol</string>
+    <string name="profile_btn_guardar">Guardar Cambios</string>
+    <string name="profile_btn_cerrar_sesion">Cerrar Sesión</string>
+
+    <!-- Profile - Categorias Spinner -->
+    <string-array name="categorias_array">
+        <item>Seleccionar categoría</item>
+        <item>Pre-Infantil (&lt;10)</item>
+        <item>Infantil (10-12)</item>
+        <item>Menores (13-14)</item>
+        <item>Juvenil (15-17)</item>
+        <item>Mayores/Senior (18-34)</item>
+        <item>Máster (35+)</item>
+    </string-array>
+
+    <!-- Specialization (HU4) -->
+    <string name="btn_especializaciones">Gestionar Especializaciones</string>
+    <string name="label_especializacion">Especialización Deportiva</string>
+    <string name="label_especializacion_desc">Selecciona una o más pruebas</string>
+    <string name="label_velocidad">Velocidad</string>
+    <string name="chk_100m_planos">100m Planos (Velocidad)</string>
+    <string name="chk_200m_planos">200m Planos (Velocidad)</string>
+    <string name="chk_400m_planos">400m Planos (Velocidad)</string>
+    <string name="label_potencia">Potencia</string>
+    <string name="chk_salto_longitud">Salto de Longitud (Potencia)</string>
+    <string name="chk_salto_altura">Salto de Altura (Potencia)</string>
+    <string name="chk_lanzamiento_bala">Lanzamiento de Bala (Potencia)</string>
+
+    <!-- Calendar HU5 -->
+    <string name="calendar_title">Calendario de Entrenamientos</string>
+    <string name="calendar_btn_nuevo">+ Nuevo Entrenamiento</string>
+    <string name="calendar_no_entrenamientos">Sin entrenamientos programados para este día</string>
+    <string name="calendar_dialog_titulo">Nuevo Entrenamiento</string>
+    <string name="calendar_dialog_editar">Editar Entrenamiento</string>
+    <string name="calendar_hint_hora">Hora (HH:mm)</string>
+    <string name="calendar_label_tipo">Tipo de Entrenamiento</string>
+    <string name="calendar_label_atleta">Atleta</string>
+    <string name="calendar_label_observaciones">Observaciones</string>
+    <string name="calendar_btn_guardar">Guardar</string>
+    <string name="calendar_btn_eliminar">Eliminar</string>
+    <string name="calendar_btn_cancelar">Cancelar</string>
+    <string name="calendar_sin_atleta">Seleccionar atleta</string>
+    <string name="calendar_entrenamientos_title">Entrenamientos del</string>
+    <string name="calendar_delete_confirm">¿Eliminar este entrenamiento?</string>
+    <string name="toast_sin_atleta_seleccionado">Seleccione un atleta</string>
+    <string name="calendar_label_hora">Hora</string>
+    <string name="calendar_label_minuto">Minuto</string>
+    <string name="calendar_error_hora">Ingrese una hora</string>
+    <string name="calendar_error_tipo">Seleccione un tipo</string>
+    <string name="calendar_creado">Entrenamiento creado</string>
+    <string name="calendar_actualizado">Entrenamiento actualizado</string>
+    <string name="calendar_eliminado">Entrenamiento eliminado</string>
+
+    <!-- Stopwatch HU6 -->
+    <string name="stopwatch_default">00:00.00</string>
+    <string name="stopwatch_iniciar">Iniciar</string>
+    <string name="stopwatch_detener">Detener</string>
+    <string name="stopwatch_top1">Mejor Tiempo 1</string>
+    <string name="stopwatch_top2">Mejor Tiempo 2</string>
+    <string name="stopwatch_top_empty">—</string>
+    <string name="stopwatch_no_athlete">No hay atletas registrados</string>
+    <string name="stopwatch_hint_buscar">Buscar atleta por nombre…</string>
+    <string name="stopwatch_corriendo">Corriendo…</string>
+
+    <!-- MultiLane HU7 -->
+    <string name="stopwatch_reset">Reiniciar</string>
+    <string name="stopwatch_select_atleta">Seleccionar atleta</string>
+    <string name="stopwatch_guardar">Guardar tiempo en Planilla</string>
+    <string name="multilane_guardar">Guardar tiempos en Planilla</string>
+    <string name="athlete_list_fab_add">Agregar atleta</string>
+    <string name="stopwatch_multicarril">Multicarril (HU7)</string>
+    <string name="multilane_carril1">CARRIL A</string>
+    <string name="multilane_carril2">CARRIL B</string>
+    <string name="multilane_iniciar_formato">CARRIL %d - Iniciar</string>
+    <string name="multilane_default">00:00.00</string>
+    <string name="multilane_select_atleta_a">Seleccionar atleta A</string>
+    <string name="multilane_select_atleta_b">Seleccionar atleta B</string>
+    <string name="multilane_iniciar_ambos">Iniciar ambos</string>
+    <string name="multilane_corriendo">Corriendo...</string>
+    <string name="multilane_reiniciar">Reiniciar</string>
+    <string name="multilane_detener_a">Detener A</string>
+    <string name="multilane_detener_b">Detener B</string>
+
+    <!-- Planilla HU8 -->
+    <string name="planilla_title">Planilla de Contingencia</string>
+    <string name="planilla_header_atleta">Atleta</string>
+    <string name="planilla_header_prueba">Prueba</string>
+    <string name="planilla_header_tiempo">Tiempo Manual</string>
+    <string name="planilla_hint_atleta">Nombre</string>
+    <string name="planilla_hint_prueba">Ej: 100m</string>
+    <string name="planilla_hint_tiempo">mm:ss.dd</string>
+    <string name="planilla_guardar">Guardar Planilla</string>
+    <string name="planilla_sin_registros">Sin registros</string>
+    <string name="planilla_mejor_1">Mejor 1</string>
+    <string name="planilla_mejor_2">Mejor 2</string>
+    <string name="planilla_atras">Atrás</string>
+    <string name="planilla_historial_title">Historial de Resultados</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_atletas">Atletas</string>
+    <string name="nav_cronometro">Cronómetro</string>
+    <string name="nav_planilla">Planilla</string>
+    <string name="nav_dietas">Dietas</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Home / Dashboard -->
+    <string name="home_calendario_title">Calendario</string>
+    <string name="home_calendario_subtitle">Próximos eventos y entrenamientos</string>
+    <string name="home_btn_ver_calendario">Ver calendario completo</string>
+    <string name="home_accesos_title">Accesos Rápidos</string>
+    <string name="home_card_atletas">Atletas</string>
+    <string name="home_card_multicarril">Multicarril</string>
+    <string name="home_alertas_title">Alertas Pendientes</string>
+    <string name="home_stats_title">Estadísticas</string>
+    <string name="home_welcome">Bienvenido, Entrenador!</string>
+
+    <!-- Diet HU10 -->
+    <string name="diet_tabs_label">Pestañas de dieta por tipo de preparación</string>
+    <string name="diet_pager_label">Contenido de la dieta seleccionada</string>
+    <string name="diet_velocidad_title">Alto en Proteínas</string>
+    <string name="diet_resistencia_title">Carbohidratos Complejos</string>
+    <string name="diet_vel_item1">• Pechuga de pollo a la plancha</string>
+    <string name="diet_vel_item2">• Pescado (atún / salmón)</string>
+    <string name="diet_vel_item3">• Huevos y claras de huevo</string>
+    <string name="diet_vel_item4">• Lácteos descremados (yogurt, queso)</string>
+    <string name="diet_vel_item5">• Suplementos proteicos (batidos)</string>
+    <string name="diet_res_item1">• Avena y granola integral</string>
+    <string name="diet_res_item2">• Arroz integral y quinoa</string>
+    <string name="diet_res_item3">• Pasta integral</string>
+    <string name="diet_res_item4">• Plátano y frutas deshidratadas</string>
+    <string name="diet_res_item5">• Batidos de recuperación</string>
+
+    <!-- Alert HU9 -->
+    <string name="alert_control_peso">Control de Peso Pendiente</string>
+
+    <!-- Athlete Detail -->
+    <string name="athlete_detail_fisico_guardado">Control físico guardado</string>
+    <string name="athlete_detail_error_numeros">Ingrese valores numéricos válidos</string>
+    <string name="athlete_detail_categoria_actualizada">Categoría actualizada</string>
+    <string name="athlete_detail_doc_prefix">Doc:</string>
+    <string name="athlete_detail_telefono">Teléfono</string>
+    <string name="athlete_detail_edit_title">Editar Atleta</string>
+    <string name="athlete_detail_edit_success">Atleta actualizado correctamente</string>
+    <string name="athlete_detail_delete_title">Eliminar Atleta</string>
+    <string name="athlete_detail_delete_msg">¿Estás seguro de eliminar a %s? Esta acción no se puede deshacer.</string>
+    <string name="athlete_detail_delete_success">Atleta eliminado</string>
+    <string name="btn_editar_atleta">Editar Atleta</string>
+    <string name="btn_eliminar_atleta">Eliminar Atleta</string>
+    <string name="btn_ver_permiso">Ver permiso adjunto</string>
+    <string name="btn_guardar_cambios">Guardar Cambios</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="label_datos_tutor">Datos del Tutor</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="athlete_permiso_no_disponible">Archivo de permiso no disponible</string>
+    <string name="athlete_sin_telefono">Sin teléfono registrado</string>
+
+    <!-- Athlete Registration -->
+    <string name="athlete_reg_camara_no_disponible">No se encontró una aplicación de cámara</string>
+    <string name="athlete_reg_campos_obligatorios">Complete los campos obligatorios</string>
+    <string name="athlete_reg_exitoso">Atleta registrado exitosamente</string>
+    <string name="athlete_reg_error_numeros">Verifique los valores numéricos</string>
+    <string name="athlete_reg_permiso_adjuntado">Permiso adjuntado</string>
+    <string name="athlete_reg_foto_capturada">Foto capturada</string>
+
+    <!-- Athlete List (entrenador) -->
+    <string name="athlete_list_hint_buscar">Buscar por documento</string>
+    <string name="athlete_list_hint_buscar_nombre">Buscar por nombre…</string>
+    <string name="athlete_list_btn_buscar">Buscar Atleta</string>
+    <string name="athlete_list_title">Gestión de Atletas</string>
+    <string name="athlete_list_empty">No se encontraron atletas</string>
+    <string name="athlete_list_mostrar_todos">Mostrar todos</string>
+
+    <!-- User Management -->
+    <string name="user_search_hint">Buscar por nombre o correo...</string>
+    <string name="user_filter_all">Todos</string>
+    <string name="user_filter_entrenador">Entrenadores</string>
+    <string name="user_filter_atleta">Atletas</string>
+</resources>

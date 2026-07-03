@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Track outer oval -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M14,68 A40,15 0 1,1 94,68 A40,15 0 1,1 14,68 Z"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5" />
+
+    <!-- Track inner oval -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M22,68 A32,11 0 1,1 86,68 A32,11 0 1,1 22,68 Z"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="1.5"
+        android:alpha="0.4" />
+
+    <!-- Runner head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,28 m-6,0 a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0" />
+
+    <!-- Runner body (torso + legs) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 C50,42 46,48 42,54 L38,62 L42,64 L46,56 L50,52 L52,60 L48,72 L52,74 L56,60 L58,50 L62,54 L66,60 L70,58 L66,50 L60,44 C58,42 56,40 54,38 Z" />
+
+    <!-- Arm back (swinging behind) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M42,46 L30,40 L28,44 L40,50" />
+
+    <!-- Arm forward (swinging ahead) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M56,44 L66,36 L70,38 L60,46" />
+
+    <!-- Speed lines (naranja) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M28,52 L20,50" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M26,56 L16,54" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M30,48 L24,46" />
+
+    <!-- Finish line vertical stripes -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:alpha="0.3"
+        android:pathData="M36,88 L36,96 M41,88 L41,96 M46,88 L46,96 M51,88 L51,96 M56,88 L56,96 M61,88 L61,96 M66,88 L66,96 M71,88 L71,96" />
+
+    <!-- Finish line checkered squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.12"
+        android:pathData="M36,88 h5 v5 h-5 z M46,88 h5 v5 h-5 z M56,88 h5 v5 h-5 z M66,88 h5 v5 h-5 z" />
+
+</vector>
